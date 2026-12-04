@@ -1,0 +1,14 @@
+# Python dependencies for the ChatTube Streamlit app.
+streamlit
+python-dotenv
+requests
+youtube-transcript-api
+langchain
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain-classic
+langchain-huggingface
+langchain-ollama
+sentence-transformers
+chromadb

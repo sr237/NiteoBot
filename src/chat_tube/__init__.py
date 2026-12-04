@@ -1,0 +1,1 @@
+"""ChatTube application package."""

@@ -1,0 +1,13 @@
+# Local Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local credentials and optional environment overrides
+.env
+
+# Local app data / editor files
+.streamlit/secrets.toml
+.vscode/
+.idea/
